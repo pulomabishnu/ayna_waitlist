@@ -1,9 +1,20 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "destination": "https://www.aynahealth.co/",
-      "permanent": true
+      "permanent": false
+    },
+    {
+      "source": "/:path+",
+      "destination": "https://www.aynahealth.co/",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "no-store" }]
     }
   ]
 }
